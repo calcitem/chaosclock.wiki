@@ -1,9 +1,9 @@
 ```text
-roll_sum:667818
+roll_sum:679988
 max_depth:20
-result_sum:363673
+result_sum:370647
 
-Stage 1 took 3222 ms
+Stage 1 took 2239 ms
 board: 4, 3, 7, 11, 5, 10, 12, 0, 0, 2, 0, 0,
 depth:0
 player: 0
@@ -16,5 +16,4 @@ available move:6
   4: 6 (value: 3)
   5: 8 (value: 4)
 Stage 2 took 0 ms
-
 ```
