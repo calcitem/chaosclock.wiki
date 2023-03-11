@@ -7,7 +7,7 @@ roll_sum:6432834
 max_depth:48
 result_sum:632006
 
-Stage 1 took 3217 ms
+Stage 1 took 10851 ms
 movelist:
 roll->value: 3 ; player: 1 ; lastmove: 0 ; maxdeep: 48
  ; board: 2, 8, 11, 9, 4, 12, 10, 6, 5, 7, 1, 3,
